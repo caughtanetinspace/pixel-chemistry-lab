@@ -40,7 +40,7 @@
     "category": "простое вещество",
     "physicalState": "твёрдое",
     "descriptionRu": "Образует алмаз, графит и множество органических соединений.",
-    "particleType": "формульные единицы",
+    "particleType": "атомы",
     "visualizationType": "состав",
     "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=C"
   },
@@ -100,7 +100,7 @@
     "category": "простое вещество",
     "physicalState": "твёрдое",
     "descriptionRu": "Ионы натрия входят в состав поваренной соли.",
-    "particleType": "формульные единицы",
+    "particleType": "атомы",
     "visualizationType": "состав",
     "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Na"
   },
@@ -115,7 +115,7 @@
     "category": "простое вещество",
     "physicalState": "твёрдое",
     "descriptionRu": "Лёгкий металл, применяется в сплавах.",
-    "particleType": "формульные единицы",
+    "particleType": "атомы",
     "visualizationType": "состав",
     "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Mg"
   },
@@ -130,7 +130,7 @@
     "category": "простое вещество",
     "physicalState": "твёрдое",
     "descriptionRu": "Лёгкий металл с защитной оксидной плёнкой.",
-    "particleType": "формульные единицы",
+    "particleType": "атомы",
     "visualizationType": "состав",
     "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Al"
   },
@@ -145,7 +145,7 @@
     "category": "простое вещество",
     "physicalState": "твёрдое",
     "descriptionRu": "Распространён в силикатах и применяется как полупроводник.",
-    "particleType": "формульные единицы",
+    "particleType": "атомы",
     "visualizationType": "состав",
     "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Si"
   },
@@ -205,7 +205,7 @@
     "category": "простое вещество",
     "physicalState": "твёрдое",
     "descriptionRu": "Активный металл. Его ионы участвуют в работе клеток.",
-    "particleType": "формульные единицы",
+    "particleType": "атомы",
     "visualizationType": "состав",
     "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=K"
   },
@@ -220,7 +220,7 @@
     "category": "простое вещество",
     "physicalState": "твёрдое",
     "descriptionRu": "Входит в состав известняка и костной ткани.",
-    "particleType": "формульные единицы",
+    "particleType": "атомы",
     "visualizationType": "состав",
     "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Ca"
   },
@@ -235,7 +235,7 @@
     "category": "простое вещество",
     "physicalState": "твёрдое",
     "descriptionRu": "Основной компонент стали. Образует несколько оксидов.",
-    "particleType": "формульные единицы",
+    "particleType": "атомы",
     "visualizationType": "состав",
     "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Fe"
   },
@@ -250,7 +250,7 @@
     "category": "простое вещество",
     "physicalState": "твёрдое",
     "descriptionRu": "Красноватый металл с высокой электропроводностью.",
-    "particleType": "формульные единицы",
+    "particleType": "атомы",
     "visualizationType": "состав",
     "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Cu"
   },
@@ -265,7 +265,7 @@
     "category": "простое вещество",
     "physicalState": "твёрдое",
     "descriptionRu": "Используется для защиты стали от коррозии.",
-    "particleType": "формульные единицы",
+    "particleType": "атомы",
     "visualizationType": "состав",
     "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Zn"
   },
@@ -295,7 +295,7 @@
     "category": "простое вещество",
     "physicalState": "твёрдое",
     "descriptionRu": "Благородный металл с высокой электропроводностью.",
-    "particleType": "формульные единицы",
+    "particleType": "атомы",
     "visualizationType": "состав",
     "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Ag"
   },
@@ -325,7 +325,7 @@
     "category": "простое вещество",
     "physicalState": "твёрдое",
     "descriptionRu": "Образует малорастворимый сульфат бария.",
-    "particleType": "формульные единицы",
+    "particleType": "атомы",
     "visualizationType": "состав",
     "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Ba"
   },
@@ -340,7 +340,7 @@
     "category": "простое вещество",
     "physicalState": "твёрдое",
     "descriptionRu": "Благородный металл, используется в катализаторах.",
-    "particleType": "формульные единицы",
+    "particleType": "атомы",
     "visualizationType": "состав",
     "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Pt"
   },
@@ -355,7 +355,7 @@
     "category": "простое вещество",
     "physicalState": "твёрдое",
     "descriptionRu": "Химически стойкий благородный металл.",
-    "particleType": "формульные единицы",
+    "particleType": "атомы",
     "visualizationType": "состав",
     "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Au"
   },
@@ -370,7 +370,7 @@
     "category": "простое вещество",
     "physicalState": "твёрдое",
     "descriptionRu": "Плотный мягкий металл. Соединения свинца токсичны.",
-    "particleType": "формульные единицы",
+    "particleType": "атомы",
     "visualizationType": "состав",
     "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Pb"
   },
