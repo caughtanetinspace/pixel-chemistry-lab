@@ -1,0 +1,542 @@
+[
+  {
+    "id": "r1",
+    "reactants": [
+      "H2",
+      "O2"
+    ],
+    "products": [
+      "H2O"
+    ],
+    "reactionType": "соединение",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r2",
+    "reactants": [
+      "C",
+      "O2"
+    ],
+    "products": [
+      "CO2"
+    ],
+    "reactionType": "окисление",
+    "descriptionRu": "Полное окисление углерода.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r3",
+    "reactants": [
+      "C",
+      "O2"
+    ],
+    "products": [
+      "CO"
+    ],
+    "reactionType": "окисление",
+    "descriptionRu": "Неполное окисление углерода.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r4",
+    "reactants": [
+      "CO",
+      "O2"
+    ],
+    "products": [
+      "CO2"
+    ],
+    "reactionType": "окисление",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r5",
+    "reactants": [
+      "Fe",
+      "O2"
+    ],
+    "products": [
+      "Fe2O3"
+    ],
+    "reactionType": "окисление",
+    "descriptionRu": "Один из возможных оксидов железа.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r6",
+    "reactants": [
+      "Fe",
+      "O2"
+    ],
+    "products": [
+      "Fe3O4"
+    ],
+    "reactionType": "окисление",
+    "descriptionRu": "Один из возможных оксидов железа.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r7",
+    "reactants": [
+      "Al",
+      "O2"
+    ],
+    "products": [
+      "Al2O3"
+    ],
+    "reactionType": "соединение",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r8",
+    "reactants": [
+      "Mg",
+      "O2"
+    ],
+    "products": [
+      "MgO"
+    ],
+    "reactionType": "соединение",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r9",
+    "reactants": [
+      "Cu",
+      "O2"
+    ],
+    "products": [
+      "CuO"
+    ],
+    "reactionType": "окисление",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r10",
+    "reactants": [
+      "Zn",
+      "O2"
+    ],
+    "products": [
+      "ZnO"
+    ],
+    "reactionType": "окисление",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r11",
+    "reactants": [
+      "Si",
+      "O2"
+    ],
+    "products": [
+      "SiO2"
+    ],
+    "reactionType": "окисление",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r12",
+    "reactants": [
+      "S8",
+      "O2"
+    ],
+    "products": [
+      "SO2"
+    ],
+    "reactionType": "окисление",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r13",
+    "reactants": [
+      "SO2",
+      "O2"
+    ],
+    "products": [
+      "SO3"
+    ],
+    "reactionType": "окисление",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r14",
+    "reactants": [
+      "NO",
+      "O2"
+    ],
+    "products": [
+      "NO2"
+    ],
+    "reactionType": "окисление",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r15",
+    "reactants": [
+      "N2",
+      "H2"
+    ],
+    "products": [
+      "NH3"
+    ],
+    "reactionType": "соединение",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r16",
+    "reactants": [
+      "H2",
+      "Cl2"
+    ],
+    "products": [
+      "HCl"
+    ],
+    "reactionType": "соединение",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r17",
+    "reactants": [
+      "Na",
+      "Cl2"
+    ],
+    "products": [
+      "NaCl"
+    ],
+    "reactionType": "соединение",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r18",
+    "reactants": [
+      "CaO",
+      "H2O"
+    ],
+    "products": [
+      "Ca(OH)2"
+    ],
+    "reactionType": "соединение",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r19",
+    "reactants": [
+      "CaCO3"
+    ],
+    "products": [
+      "CaO",
+      "CO2"
+    ],
+    "reactionType": "разложение",
+    "descriptionRu": "Термическое разложение.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r20",
+    "reactants": [
+      "Mg(OH)2"
+    ],
+    "products": [
+      "MgO",
+      "H2O"
+    ],
+    "reactionType": "разложение",
+    "descriptionRu": "Термическое разложение.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r21",
+    "reactants": [
+      "Cu(OH)2"
+    ],
+    "products": [
+      "CuO",
+      "H2O"
+    ],
+    "reactionType": "разложение",
+    "descriptionRu": "Термическое разложение.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r22",
+    "reactants": [
+      "H2O2"
+    ],
+    "products": [
+      "H2O",
+      "O2"
+    ],
+    "reactionType": "разложение",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r23",
+    "reactants": [
+      "HCl",
+      "NaOH"
+    ],
+    "products": [
+      "NaCl",
+      "H2O"
+    ],
+    "reactionType": "нейтрализация",
+    "descriptionRu": "В водном растворе.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r24",
+    "reactants": [
+      "HCl",
+      "KOH"
+    ],
+    "products": [
+      "KCl",
+      "H2O"
+    ],
+    "reactionType": "нейтрализация",
+    "descriptionRu": "В водном растворе.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r25",
+    "reactants": [
+      "HCl",
+      "Ca(OH)2"
+    ],
+    "products": [
+      "CaCl2",
+      "H2O"
+    ],
+    "reactionType": "нейтрализация",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r26",
+    "reactants": [
+      "H2SO4",
+      "NaOH"
+    ],
+    "products": [
+      "Na2SO4",
+      "H2O"
+    ],
+    "reactionType": "нейтрализация",
+    "descriptionRu": "Полная нейтрализация.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r27",
+    "reactants": [
+      "HNO3",
+      "NaOH"
+    ],
+    "products": [
+      "NaNO3",
+      "H2O"
+    ],
+    "reactionType": "нейтрализация",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r28",
+    "reactants": [
+      "HNO3",
+      "KOH"
+    ],
+    "products": [
+      "KNO3",
+      "H2O"
+    ],
+    "reactionType": "нейтрализация",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r29",
+    "reactants": [
+      "Zn",
+      "HCl"
+    ],
+    "products": [
+      "ZnCl2",
+      "H2"
+    ],
+    "reactionType": "замещение",
+    "descriptionRu": "В водном растворе кислоты.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r30",
+    "reactants": [
+      "Mg",
+      "HCl"
+    ],
+    "products": [
+      "MgCl2",
+      "H2"
+    ],
+    "reactionType": "замещение",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r31",
+    "reactants": [
+      "Fe",
+      "HCl"
+    ],
+    "products": [
+      "FeCl2",
+      "H2"
+    ],
+    "reactionType": "замещение",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r32",
+    "reactants": [
+      "Zn",
+      "CuSO4"
+    ],
+    "products": [
+      "ZnSO4",
+      "Cu"
+    ],
+    "reactionType": "замещение",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r33",
+    "reactants": [
+      "AgNO3",
+      "NaCl"
+    ],
+    "products": [
+      "AgCl",
+      "NaNO3"
+    ],
+    "reactionType": "обмен",
+    "descriptionRu": "Образуется осадок хлорида серебра.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r34",
+    "reactants": [
+      "BaCl2",
+      "Na2SO4"
+    ],
+    "products": [
+      "BaSO4",
+      "NaCl"
+    ],
+    "reactionType": "обмен",
+    "descriptionRu": "Образуется осадок сульфата бария.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r35",
+    "reactants": [
+      "CaCl2",
+      "Na2CO3"
+    ],
+    "products": [
+      "CaCO3",
+      "NaCl"
+    ],
+    "reactionType": "обмен",
+    "descriptionRu": "Образуется осадок карбоната кальция.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r36",
+    "reactants": [
+      "CuSO4",
+      "NaOH"
+    ],
+    "products": [
+      "Cu(OH)2",
+      "Na2SO4"
+    ],
+    "reactionType": "обмен",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r37",
+    "reactants": [
+      "CaCO3",
+      "HCl"
+    ],
+    "products": [
+      "CaCl2",
+      "CO2",
+      "H2O"
+    ],
+    "reactionType": "обмен",
+    "descriptionRu": "Выделяется углекислый газ.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r38",
+    "reactants": [
+      "NaHCO3",
+      "HCl"
+    ],
+    "products": [
+      "NaCl",
+      "CO2",
+      "H2O"
+    ],
+    "reactionType": "обмен",
+    "descriptionRu": "Сравните число атомов каждого элемента по обе стороны уравнения.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r39",
+    "reactants": [
+      "CH4",
+      "O2"
+    ],
+    "products": [
+      "CO2",
+      "H2O"
+    ],
+    "reactionType": "окисление",
+    "descriptionRu": "Полное окисление.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  },
+  {
+    "id": "r40",
+    "reactants": [
+      "C2H5OH",
+      "O2"
+    ],
+    "products": [
+      "CO2",
+      "H2O"
+    ],
+    "reactionType": "окисление",
+    "descriptionRu": "Полное окисление.",
+    "sourceReference": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+  }
+]

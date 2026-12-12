@@ -1,0 +1,1439 @@
+[
+  {
+    "id": "H2",
+    "formula": "H2",
+    "nameRu": "Водород",
+    "aliases": [],
+    "composition": {
+      "H": 2
+    },
+    "category": "простое вещество",
+    "physicalState": "газ",
+    "descriptionRu": "Самый лёгкий элемент. Входит в состав воды и органических соединений.",
+    "particleType": "молекулы",
+    "visualizationType": "структура",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=H2"
+  },
+  {
+    "id": "He",
+    "formula": "He",
+    "nameRu": "Гелий",
+    "aliases": [],
+    "composition": {
+      "He": 1
+    },
+    "category": "простое вещество",
+    "physicalState": "газ",
+    "descriptionRu": "Химически малоактивный одноатомный газ.",
+    "particleType": "атомы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=He"
+  },
+  {
+    "id": "C",
+    "formula": "C",
+    "nameRu": "Углерод",
+    "aliases": [],
+    "composition": {
+      "C": 1
+    },
+    "category": "простое вещество",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Образует алмаз, графит и множество органических соединений.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=C"
+  },
+  {
+    "id": "N2",
+    "formula": "N2",
+    "nameRu": "Азот",
+    "aliases": [],
+    "composition": {
+      "N": 2
+    },
+    "category": "простое вещество",
+    "physicalState": "газ",
+    "descriptionRu": "Молекулярный азот составляет основную часть воздуха.",
+    "particleType": "молекулы",
+    "visualizationType": "структура",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=N2"
+  },
+  {
+    "id": "O2",
+    "formula": "O2",
+    "nameRu": "Кислород",
+    "aliases": [],
+    "composition": {
+      "O": 2
+    },
+    "category": "простое вещество",
+    "physicalState": "газ",
+    "descriptionRu": "Входит в состав воды и большинства оксидов.",
+    "particleType": "молекулы",
+    "visualizationType": "структура",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=O2"
+  },
+  {
+    "id": "F2",
+    "formula": "F2",
+    "nameRu": "Фтор",
+    "aliases": [],
+    "composition": {
+      "F": 2
+    },
+    "category": "простое вещество",
+    "physicalState": "газ",
+    "descriptionRu": "Самый электроотрицательный элемент.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=F2"
+  },
+  {
+    "id": "Na",
+    "formula": "Na",
+    "nameRu": "Натрий",
+    "aliases": [],
+    "composition": {
+      "Na": 1
+    },
+    "category": "простое вещество",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Ионы натрия входят в состав поваренной соли.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Na"
+  },
+  {
+    "id": "Mg",
+    "formula": "Mg",
+    "nameRu": "Магний",
+    "aliases": [],
+    "composition": {
+      "Mg": 1
+    },
+    "category": "простое вещество",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Лёгкий металл, применяется в сплавах.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Mg"
+  },
+  {
+    "id": "Al",
+    "formula": "Al",
+    "nameRu": "Алюминий",
+    "aliases": [],
+    "composition": {
+      "Al": 1
+    },
+    "category": "простое вещество",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Лёгкий металл с защитной оксидной плёнкой.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Al"
+  },
+  {
+    "id": "Si",
+    "formula": "Si",
+    "nameRu": "Кремний",
+    "aliases": [],
+    "composition": {
+      "Si": 1
+    },
+    "category": "простое вещество",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Распространён в силикатах и применяется как полупроводник.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Si"
+  },
+  {
+    "id": "P4",
+    "formula": "P4",
+    "nameRu": "Фосфор",
+    "aliases": [],
+    "composition": {
+      "P": 4
+    },
+    "category": "простое вещество",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Входит в состав фосфатов. Белый фосфор состоит из молекул P₄.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=P4"
+  },
+  {
+    "id": "S8",
+    "formula": "S8",
+    "nameRu": "Сера",
+    "aliases": [],
+    "composition": {
+      "S": 8
+    },
+    "category": "простое вещество",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Ромбическая сера содержит кольцевые молекулы S₈.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=S8"
+  },
+  {
+    "id": "Cl2",
+    "formula": "Cl2",
+    "nameRu": "Хлор",
+    "aliases": [],
+    "composition": {
+      "Cl": 2
+    },
+    "category": "простое вещество",
+    "physicalState": "газ",
+    "descriptionRu": "В природе распространён в виде хлоридов.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Cl2"
+  },
+  {
+    "id": "K",
+    "formula": "K",
+    "nameRu": "Калий",
+    "aliases": [],
+    "composition": {
+      "K": 1
+    },
+    "category": "простое вещество",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Активный металл. Его ионы участвуют в работе клеток.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=K"
+  },
+  {
+    "id": "Ca",
+    "formula": "Ca",
+    "nameRu": "Кальций",
+    "aliases": [],
+    "composition": {
+      "Ca": 1
+    },
+    "category": "простое вещество",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Входит в состав известняка и костной ткани.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Ca"
+  },
+  {
+    "id": "Fe",
+    "formula": "Fe",
+    "nameRu": "Железо",
+    "aliases": [],
+    "composition": {
+      "Fe": 1
+    },
+    "category": "простое вещество",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Основной компонент стали. Образует несколько оксидов.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Fe"
+  },
+  {
+    "id": "Cu",
+    "formula": "Cu",
+    "nameRu": "Медь",
+    "aliases": [],
+    "composition": {
+      "Cu": 1
+    },
+    "category": "простое вещество",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Красноватый металл с высокой электропроводностью.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Cu"
+  },
+  {
+    "id": "Zn",
+    "formula": "Zn",
+    "nameRu": "Цинк",
+    "aliases": [],
+    "composition": {
+      "Zn": 1
+    },
+    "category": "простое вещество",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Используется для защиты стали от коррозии.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Zn"
+  },
+  {
+    "id": "Br2",
+    "formula": "Br2",
+    "nameRu": "Бром",
+    "aliases": [],
+    "composition": {
+      "Br": 2
+    },
+    "category": "простое вещество",
+    "physicalState": "жидкость",
+    "descriptionRu": "При комнатной температуре простое вещество жидкое.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Br2"
+  },
+  {
+    "id": "Ag",
+    "formula": "Ag",
+    "nameRu": "Серебро",
+    "aliases": [],
+    "composition": {
+      "Ag": 1
+    },
+    "category": "простое вещество",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Благородный металл с высокой электропроводностью.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Ag"
+  },
+  {
+    "id": "I2",
+    "formula": "I2",
+    "nameRu": "Йод",
+    "aliases": [],
+    "composition": {
+      "I": 2
+    },
+    "category": "простое вещество",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Образует тёмные кристаллы и фиолетовые пары.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=I2"
+  },
+  {
+    "id": "Ba",
+    "formula": "Ba",
+    "nameRu": "Барий",
+    "aliases": [],
+    "composition": {
+      "Ba": 1
+    },
+    "category": "простое вещество",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Образует малорастворимый сульфат бария.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Ba"
+  },
+  {
+    "id": "Pt",
+    "formula": "Pt",
+    "nameRu": "Платина",
+    "aliases": [],
+    "composition": {
+      "Pt": 1
+    },
+    "category": "простое вещество",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Благородный металл, используется в катализаторах.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Pt"
+  },
+  {
+    "id": "Au",
+    "formula": "Au",
+    "nameRu": "Золото",
+    "aliases": [],
+    "composition": {
+      "Au": 1
+    },
+    "category": "простое вещество",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Химически стойкий благородный металл.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Au"
+  },
+  {
+    "id": "Pb",
+    "formula": "Pb",
+    "nameRu": "Свинец",
+    "aliases": [],
+    "composition": {
+      "Pb": 1
+    },
+    "category": "простое вещество",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Плотный мягкий металл. Соединения свинца токсичны.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Pb"
+  },
+  {
+    "id": "H2O",
+    "formula": "H2O",
+    "nameRu": "Вода",
+    "aliases": [],
+    "composition": {
+      "H": 2,
+      "O": 1
+    },
+    "category": "оксид",
+    "physicalState": "жидкость",
+    "descriptionRu": "В молекуле воды связи O–H расположены под углом.",
+    "particleType": "молекулы",
+    "visualizationType": "структура",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=H2O"
+  },
+  {
+    "id": "H2O2",
+    "formula": "H2O2",
+    "nameRu": "Пероксид водорода",
+    "aliases": [],
+    "composition": {
+      "H": 2,
+      "O": 2
+    },
+    "category": "пероксид",
+    "physicalState": "жидкость",
+    "descriptionRu": "Содержит связь O–O.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=H2O2"
+  },
+  {
+    "id": "CO",
+    "formula": "CO",
+    "nameRu": "Монооксид углерода",
+    "aliases": [
+      "Угарный газ"
+    ],
+    "composition": {
+      "C": 1,
+      "O": 1
+    },
+    "category": "оксид",
+    "physicalState": "газ",
+    "descriptionRu": "Угарный газ.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=CO"
+  },
+  {
+    "id": "CO2",
+    "formula": "CO2",
+    "nameRu": "Диоксид углерода",
+    "aliases": [
+      "Углекислый газ"
+    ],
+    "composition": {
+      "C": 1,
+      "O": 2
+    },
+    "category": "оксид",
+    "physicalState": "газ",
+    "descriptionRu": "Углекислый газ. Молекула линейная.",
+    "particleType": "молекулы",
+    "visualizationType": "структура",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=CO2"
+  },
+  {
+    "id": "SiO2",
+    "formula": "SiO2",
+    "nameRu": "Диоксид кремния",
+    "aliases": [],
+    "composition": {
+      "Si": 1,
+      "O": 2
+    },
+    "category": "оксид",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Основной компонент кварца.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=SiO2"
+  },
+  {
+    "id": "SO2",
+    "formula": "SO2",
+    "nameRu": "Диоксид серы",
+    "aliases": [],
+    "composition": {
+      "S": 1,
+      "O": 2
+    },
+    "category": "оксид",
+    "physicalState": "газ",
+    "descriptionRu": "Известен как сернистый газ.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=SO2"
+  },
+  {
+    "id": "SO3",
+    "formula": "SO3",
+    "nameRu": "Триоксид серы",
+    "aliases": [],
+    "composition": {
+      "S": 1,
+      "O": 3
+    },
+    "category": "оксид",
+    "physicalState": "зависит от модификации",
+    "descriptionRu": "Соответствует серной кислоте как её ангидрид.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=SO3"
+  },
+  {
+    "id": "NO",
+    "formula": "NO",
+    "nameRu": "Монооксид азота",
+    "aliases": [],
+    "composition": {
+      "N": 1,
+      "O": 1
+    },
+    "category": "оксид",
+    "physicalState": "газ",
+    "descriptionRu": "Оксид азота(II).",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=NO"
+  },
+  {
+    "id": "NO2",
+    "formula": "NO2",
+    "nameRu": "Диоксид азота",
+    "aliases": [],
+    "composition": {
+      "N": 1,
+      "O": 2
+    },
+    "category": "оксид",
+    "physicalState": "газ",
+    "descriptionRu": "Может димеризоваться в N₂O₄.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=NO2"
+  },
+  {
+    "id": "FeO",
+    "formula": "FeO",
+    "nameRu": "Оксид железа(II)",
+    "aliases": [],
+    "composition": {
+      "Fe": 1,
+      "O": 1
+    },
+    "category": "оксид",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Идеализированная формула вюстита.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=FeO"
+  },
+  {
+    "id": "Fe2O3",
+    "formula": "Fe2O3",
+    "nameRu": "Оксид железа(III)",
+    "aliases": [],
+    "composition": {
+      "Fe": 2,
+      "O": 3
+    },
+    "category": "оксид",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав минерала гематита.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Fe2O3"
+  },
+  {
+    "id": "Fe3O4",
+    "formula": "Fe3O4",
+    "nameRu": "Оксид железа(II,III)",
+    "aliases": [],
+    "composition": {
+      "Fe": 3,
+      "O": 4
+    },
+    "category": "оксид",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав минерала магнетита.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Fe3O4"
+  },
+  {
+    "id": "CaO",
+    "formula": "CaO",
+    "nameRu": "Оксид кальция",
+    "aliases": [
+      "Негашёная известь"
+    ],
+    "composition": {
+      "Ca": 1,
+      "O": 1
+    },
+    "category": "оксид",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Негашёная известь.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=CaO"
+  },
+  {
+    "id": "MgO",
+    "formula": "MgO",
+    "nameRu": "Оксид магния",
+    "aliases": [],
+    "composition": {
+      "Mg": 1,
+      "O": 1
+    },
+    "category": "оксид",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=MgO"
+  },
+  {
+    "id": "Al2O3",
+    "formula": "Al2O3",
+    "nameRu": "Оксид алюминия",
+    "aliases": [],
+    "composition": {
+      "Al": 2,
+      "O": 3
+    },
+    "category": "оксид",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав минерала корунда.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Al2O3"
+  },
+  {
+    "id": "CuO",
+    "formula": "CuO",
+    "nameRu": "Оксид меди(II)",
+    "aliases": [],
+    "composition": {
+      "Cu": 1,
+      "O": 1
+    },
+    "category": "оксид",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=CuO"
+  },
+  {
+    "id": "ZnO",
+    "formula": "ZnO",
+    "nameRu": "Оксид цинка",
+    "aliases": [],
+    "composition": {
+      "Zn": 1,
+      "O": 1
+    },
+    "category": "оксид",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Амфотерный оксид.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=ZnO"
+  },
+  {
+    "id": "HCl",
+    "formula": "HCl",
+    "nameRu": "Хлороводород",
+    "aliases": [],
+    "composition": {
+      "H": 1,
+      "Cl": 1
+    },
+    "category": "галогеноводород",
+    "physicalState": "газ",
+    "descriptionRu": "Водный раствор называется соляной кислотой.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=HCl"
+  },
+  {
+    "id": "H2SO4",
+    "formula": "H2SO4",
+    "nameRu": "Серная кислота",
+    "aliases": [],
+    "composition": {
+      "H": 2,
+      "S": 1,
+      "O": 4
+    },
+    "category": "кислота",
+    "physicalState": "жидкость",
+    "descriptionRu": "Справочная формула чистого вещества.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=H2SO4"
+  },
+  {
+    "id": "HNO3",
+    "formula": "HNO3",
+    "nameRu": "Азотная кислота",
+    "aliases": [],
+    "composition": {
+      "H": 1,
+      "N": 1,
+      "O": 3
+    },
+    "category": "кислота",
+    "physicalState": "жидкость",
+    "descriptionRu": "Справочная формула чистого вещества.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=HNO3"
+  },
+  {
+    "id": "H3PO4",
+    "formula": "H3PO4",
+    "nameRu": "Ортофосфорная кислота",
+    "aliases": [],
+    "composition": {
+      "H": 3,
+      "P": 1,
+      "O": 4
+    },
+    "category": "кислота",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состояние указано для чистого вещества.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=H3PO4"
+  },
+  {
+    "id": "H2S",
+    "formula": "H2S",
+    "nameRu": "Сероводород",
+    "aliases": [],
+    "composition": {
+      "H": 2,
+      "S": 1
+    },
+    "category": "бинарное соединение",
+    "physicalState": "газ",
+    "descriptionRu": "В воде проявляет свойства слабой кислоты.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=H2S"
+  },
+  {
+    "id": "NH3",
+    "formula": "NH3",
+    "nameRu": "Аммиак",
+    "aliases": [],
+    "composition": {
+      "N": 1,
+      "H": 3
+    },
+    "category": "гидрид",
+    "physicalState": "газ",
+    "descriptionRu": "Молекула имеет пирамидальную геометрию.",
+    "particleType": "молекулы",
+    "visualizationType": "структура",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=NH3"
+  },
+  {
+    "id": "NaOH",
+    "formula": "NaOH",
+    "nameRu": "Гидроксид натрия",
+    "aliases": [],
+    "composition": {
+      "Na": 1,
+      "O": 1,
+      "H": 1
+    },
+    "category": "основание",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Растворимое основание.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=NaOH"
+  },
+  {
+    "id": "KOH",
+    "formula": "KOH",
+    "nameRu": "Гидроксид калия",
+    "aliases": [],
+    "composition": {
+      "K": 1,
+      "O": 1,
+      "H": 1
+    },
+    "category": "основание",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=KOH"
+  },
+  {
+    "id": "Ca(OH)2",
+    "formula": "Ca(OH)2",
+    "nameRu": "Гидроксид кальция",
+    "aliases": [
+      "Гашёная известь"
+    ],
+    "composition": {
+      "Ca": 1,
+      "O": 2,
+      "H": 2
+    },
+    "category": "основание",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Гашёная известь.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Ca(OH)2"
+  },
+  {
+    "id": "Mg(OH)2",
+    "formula": "Mg(OH)2",
+    "nameRu": "Гидроксид магния",
+    "aliases": [],
+    "composition": {
+      "Mg": 1,
+      "O": 2,
+      "H": 2
+    },
+    "category": "основание",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Mg(OH)2"
+  },
+  {
+    "id": "Cu(OH)2",
+    "formula": "Cu(OH)2",
+    "nameRu": "Гидроксид меди(II)",
+    "aliases": [],
+    "composition": {
+      "Cu": 1,
+      "O": 2,
+      "H": 2
+    },
+    "category": "основание",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Cu(OH)2"
+  },
+  {
+    "id": "Fe(OH)3",
+    "formula": "Fe(OH)3",
+    "nameRu": "Гидроксид железа(III)",
+    "aliases": [],
+    "composition": {
+      "Fe": 1,
+      "O": 3,
+      "H": 3
+    },
+    "category": "основание",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Идеализированное обозначение гидратированного осадка железа(III).",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Fe(OH)3"
+  },
+  {
+    "id": "NaCl",
+    "formula": "NaCl",
+    "nameRu": "Хлорид натрия",
+    "aliases": [],
+    "composition": {
+      "Na": 1,
+      "Cl": 1
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Ионное соединение, основной компонент поваренной соли.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=NaCl"
+  },
+  {
+    "id": "KCl",
+    "formula": "KCl",
+    "nameRu": "Хлорид калия",
+    "aliases": [],
+    "composition": {
+      "K": 1,
+      "Cl": 1
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=KCl"
+  },
+  {
+    "id": "CaCl2",
+    "formula": "CaCl2",
+    "nameRu": "Хлорид кальция",
+    "aliases": [],
+    "composition": {
+      "Ca": 1,
+      "Cl": 2
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=CaCl2"
+  },
+  {
+    "id": "MgCl2",
+    "formula": "MgCl2",
+    "nameRu": "Хлорид магния",
+    "aliases": [],
+    "composition": {
+      "Mg": 1,
+      "Cl": 2
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=MgCl2"
+  },
+  {
+    "id": "AlCl3",
+    "formula": "AlCl3",
+    "nameRu": "Хлорид алюминия",
+    "aliases": [],
+    "composition": {
+      "Al": 1,
+      "Cl": 3
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Справочная запись для безводного вещества.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=AlCl3"
+  },
+  {
+    "id": "FeCl2",
+    "formula": "FeCl2",
+    "nameRu": "Хлорид железа(II)",
+    "aliases": [],
+    "composition": {
+      "Fe": 1,
+      "Cl": 2
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=FeCl2"
+  },
+  {
+    "id": "FeCl3",
+    "formula": "FeCl3",
+    "nameRu": "Хлорид железа(III)",
+    "aliases": [],
+    "composition": {
+      "Fe": 1,
+      "Cl": 3
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=FeCl3"
+  },
+  {
+    "id": "CuCl2",
+    "formula": "CuCl2",
+    "nameRu": "Хлорид меди(II)",
+    "aliases": [],
+    "composition": {
+      "Cu": 1,
+      "Cl": 2
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=CuCl2"
+  },
+  {
+    "id": "ZnCl2",
+    "formula": "ZnCl2",
+    "nameRu": "Хлорид цинка",
+    "aliases": [],
+    "composition": {
+      "Zn": 1,
+      "Cl": 2
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=ZnCl2"
+  },
+  {
+    "id": "BaCl2",
+    "formula": "BaCl2",
+    "nameRu": "Хлорид бария",
+    "aliases": [],
+    "composition": {
+      "Ba": 1,
+      "Cl": 2
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=BaCl2"
+  },
+  {
+    "id": "AgCl",
+    "formula": "AgCl",
+    "nameRu": "Хлорид серебра",
+    "aliases": [],
+    "composition": {
+      "Ag": 1,
+      "Cl": 1
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Малорастворим в воде.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=AgCl"
+  },
+  {
+    "id": "NH4Cl",
+    "formula": "NH4Cl",
+    "nameRu": "Хлорид аммония",
+    "aliases": [],
+    "composition": {
+      "N": 1,
+      "H": 4,
+      "Cl": 1
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=NH4Cl"
+  },
+  {
+    "id": "CaCO3",
+    "formula": "CaCO3",
+    "nameRu": "Карбонат кальция",
+    "aliases": [],
+    "composition": {
+      "Ca": 1,
+      "C": 1,
+      "O": 3
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав минерала кальцита.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=CaCO3"
+  },
+  {
+    "id": "Na2CO3",
+    "formula": "Na2CO3",
+    "nameRu": "Карбонат натрия",
+    "aliases": [],
+    "composition": {
+      "Na": 2,
+      "C": 1,
+      "O": 3
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Na2CO3"
+  },
+  {
+    "id": "NaHCO3",
+    "formula": "NaHCO3",
+    "nameRu": "Гидрокарбонат натрия",
+    "aliases": [
+      "Пищевая сода"
+    ],
+    "composition": {
+      "Na": 1,
+      "H": 1,
+      "C": 1,
+      "O": 3
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Пищевая сода.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=NaHCO3"
+  },
+  {
+    "id": "Na2SO4",
+    "formula": "Na2SO4",
+    "nameRu": "Сульфат натрия",
+    "aliases": [],
+    "composition": {
+      "Na": 2,
+      "S": 1,
+      "O": 4
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Na2SO4"
+  },
+  {
+    "id": "MgSO4",
+    "formula": "MgSO4",
+    "nameRu": "Сульфат магния",
+    "aliases": [],
+    "composition": {
+      "Mg": 1,
+      "S": 1,
+      "O": 4
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=MgSO4"
+  },
+  {
+    "id": "BaSO4",
+    "formula": "BaSO4",
+    "nameRu": "Сульфат бария",
+    "aliases": [],
+    "composition": {
+      "Ba": 1,
+      "S": 1,
+      "O": 4
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Малорастворим в воде.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=BaSO4"
+  },
+  {
+    "id": "CuSO4",
+    "formula": "CuSO4",
+    "nameRu": "Сульфат меди(II)",
+    "aliases": [],
+    "composition": {
+      "Cu": 1,
+      "S": 1,
+      "O": 4
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Формула относится к безводному соединению.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=CuSO4"
+  },
+  {
+    "id": "ZnSO4",
+    "formula": "ZnSO4",
+    "nameRu": "Сульфат цинка",
+    "aliases": [],
+    "composition": {
+      "Zn": 1,
+      "S": 1,
+      "O": 4
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=ZnSO4"
+  },
+  {
+    "id": "Al2(SO4)3",
+    "formula": "Al2(SO4)3",
+    "nameRu": "Сульфат алюминия",
+    "aliases": [],
+    "composition": {
+      "Al": 2,
+      "S": 3,
+      "O": 12
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Al2(SO4)3"
+  },
+  {
+    "id": "AgNO3",
+    "formula": "AgNO3",
+    "nameRu": "Нитрат серебра",
+    "aliases": [],
+    "composition": {
+      "Ag": 1,
+      "N": 1,
+      "O": 3
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=AgNO3"
+  },
+  {
+    "id": "NaNO3",
+    "formula": "NaNO3",
+    "nameRu": "Нитрат натрия",
+    "aliases": [],
+    "composition": {
+      "Na": 1,
+      "N": 1,
+      "O": 3
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=NaNO3"
+  },
+  {
+    "id": "KNO3",
+    "formula": "KNO3",
+    "nameRu": "Нитрат калия",
+    "aliases": [],
+    "composition": {
+      "K": 1,
+      "N": 1,
+      "O": 3
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=KNO3"
+  },
+  {
+    "id": "Ca3(PO4)2",
+    "formula": "Ca3(PO4)2",
+    "nameRu": "Фосфат кальция",
+    "aliases": [],
+    "composition": {
+      "Ca": 3,
+      "P": 2,
+      "O": 8
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=Ca3(PO4)2"
+  },
+  {
+    "id": "FeS",
+    "formula": "FeS",
+    "nameRu": "Сульфид железа(II)",
+    "aliases": [],
+    "composition": {
+      "Fe": 1,
+      "S": 1
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=FeS"
+  },
+  {
+    "id": "ZnS",
+    "formula": "ZnS",
+    "nameRu": "Сульфид цинка",
+    "aliases": [],
+    "composition": {
+      "Zn": 1,
+      "S": 1
+    },
+    "category": "соль",
+    "physicalState": "твёрдое",
+    "descriptionRu": "Состав формульной единицы указан в справочной формуле.",
+    "particleType": "формульные единицы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=ZnS"
+  },
+  {
+    "id": "CH4",
+    "formula": "CH4",
+    "nameRu": "Метан",
+    "aliases": [],
+    "composition": {
+      "C": 1,
+      "H": 4
+    },
+    "category": "углеводород",
+    "physicalState": "газ",
+    "descriptionRu": "Простейший алкан. Молекула тетраэдрическая.",
+    "particleType": "молекулы",
+    "visualizationType": "структура",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=CH4"
+  },
+  {
+    "id": "C2H6",
+    "formula": "C2H6",
+    "nameRu": "Этан",
+    "aliases": [],
+    "composition": {
+      "C": 2,
+      "H": 6
+    },
+    "category": "углеводород",
+    "physicalState": "газ",
+    "descriptionRu": "Справочная формула чистого вещества.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=C2H6"
+  },
+  {
+    "id": "C2H4",
+    "formula": "C2H4",
+    "nameRu": "Этен",
+    "aliases": [],
+    "composition": {
+      "C": 2,
+      "H": 4
+    },
+    "category": "углеводород",
+    "physicalState": "газ",
+    "descriptionRu": "Известен также как этилен.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=C2H4"
+  },
+  {
+    "id": "C2H2",
+    "formula": "C2H2",
+    "nameRu": "Этин",
+    "aliases": [],
+    "composition": {
+      "C": 2,
+      "H": 2
+    },
+    "category": "углеводород",
+    "physicalState": "газ",
+    "descriptionRu": "Известен также как ацетилен.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=C2H2"
+  },
+  {
+    "id": "CH3OH",
+    "formula": "CH3OH",
+    "nameRu": "Метанол",
+    "aliases": [],
+    "composition": {
+      "C": 1,
+      "H": 4,
+      "O": 1
+    },
+    "category": "спирт",
+    "physicalState": "жидкость",
+    "descriptionRu": "Справочная формула чистого вещества.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=CH3OH"
+  },
+  {
+    "id": "C2H5OH",
+    "formula": "C2H5OH",
+    "nameRu": "Этанол",
+    "aliases": [],
+    "composition": {
+      "C": 2,
+      "H": 6,
+      "O": 1
+    },
+    "category": "спирт",
+    "physicalState": "жидкость",
+    "descriptionRu": "Справочная формула чистого вещества.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=C2H5OH"
+  },
+  {
+    "id": "CH3OCH3",
+    "formula": "CH3OCH3",
+    "nameRu": "Диметиловый эфир",
+    "aliases": [],
+    "composition": {
+      "C": 2,
+      "H": 6,
+      "O": 1
+    },
+    "category": "простой эфир",
+    "physicalState": "газ",
+    "descriptionRu": "Имеет тот же элементный состав, что этанол.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=CH3OCH3"
+  },
+  {
+    "id": "CH3COOH",
+    "formula": "CH3COOH",
+    "nameRu": "Уксусная кислота",
+    "aliases": [],
+    "composition": {
+      "C": 2,
+      "H": 4,
+      "O": 2
+    },
+    "category": "карбоновая кислота",
+    "physicalState": "жидкость",
+    "descriptionRu": "Справочная формула чистого вещества.",
+    "particleType": "молекулы",
+    "visualizationType": "состав",
+    "sourceReference": "https://pubchem.ncbi.nlm.nih.gov/#query=CH3COOH"
+  }
+]
