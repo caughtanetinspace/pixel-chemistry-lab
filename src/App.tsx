@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type DragEvent } from 'react'
 import background from '../assets/3.jpg'
 import { assemble, byFormula, bySymbol, elements, formatFormula, MAX_ATOMS, parseFormula, type Element, type Substance } from './chemistry/formula'
-import { parseTerm, equationText, parseEquation } from './chemistry/equation'
+import { parseTerm } from './chemistry/equation'
 import { Builder, type Log } from './components/Builder'
 import { Reaction } from './components/Reaction'
 import { Calculator } from './components/Calculator'
@@ -144,14 +144,8 @@ export default function App() {
       if (element) notify(`${element.nameRu}: реагент ${formatFormula(formula)}.`)
       if (mode === 'products') setReactants(value => appendTerm(value, formula))
       else {
-        try {
-          const { left, right } = parseEquation(equation)
-          setEquation(appendTerm(left.map(term => (term.coefficient > 1 ? term.coefficient : '') + term.formula).join(' + '), formula)
-            + ' → ' + equationText([], right).slice(3))
-        } catch {
-          const [original, ...rest] = equation.split(/->|→|=/)
-          setEquation(appendTerm(original, formula) + ' → ' + rest.join(' → ').trim())
-        }
+        const [left, ...right] = equation.split(/->|→|=/)
+        setEquation(appendTerm(left, formula) + ' → ' + right.join(' → ').trim())
       }
     }
   }

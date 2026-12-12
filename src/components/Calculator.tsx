@@ -23,7 +23,7 @@ export function Calculator({ formula, setFormula, fields, log, select, notify }:
     const particles = substance?.particleType ?? 'частицы по заданной формуле (тип не установлен)'
     const summary = `${name}\nM = ${f(details.molarMass)} г/моль` + (converted ?
       `\nm = ${f(converted.grams)} г\nn = ${f(converted.moles)} моль\nN = ${f(converted.particles)} (${particles})` : '')
-    return { parsed, substance, details, converted, summary, name, particles, amount }
+    return { inputFormula: formula, parsed, substance, details, converted, summary, name, particles, amount }
   }
 
   return <>
@@ -49,7 +49,7 @@ export function Calculator({ formula, setFormula, fields, log, select, notify }:
       </div>
     </form>
     {error && <p className="error" role="alert">{error}</p>}
-    {result && result.parsed.formula === formula.trim().replace(/[₀-₉]/g, digit => String('₀₁₂₃₄₅₆₇₈₉'.indexOf(digit))) && <section className="result" aria-label="Результат калькулятора">
+    {result && result.inputFormula === formula && <section className="result" aria-label="Результат калькулятора">
       <strong className="formula">{result.name} · {f(result.details.molarMass)} г/моль</strong>
       {result.converted && <dl className="readout"><dt>Масса</dt><dd>{f(result.converted.grams)} г</dd>
         <dt>Количество</dt><dd>{f(result.converted.moles)} моль</dd><dt>Число частиц</dt>
@@ -58,7 +58,7 @@ export function Calculator({ formula, setFormula, fields, log, select, notify }:
         <p>M = Σ(Aᵢ × kᵢ) = {result.details.rows.map(row => `${row.count} × ${f(row.atomicMass)}`).join(' + ')} = {f(result.details.molarMass)} г/моль</p>
         {result.converted && <>
           <p>{result.amount.kind === 'mass' ? `n = m / M = ${f(result.converted.input)} / ${f(result.details.molarMass)}`
-            : result.amount.kind === 'particles' ? `n = N / Nₐ = ${f(result.converted.input)} / 6,02214076 × 10²³ (деление на Nₐ)`
+            : result.amount.kind === 'particles' ? `n = N / Nₐ = ${f(result.converted.input)} / (6,02214076 × 10²³)`
               : `n = ${f(result.converted.input)} моль после перевода единиц`}</p>
           <p>m = n × M = {f(result.converted.grams)} г<br />N = n × Nₐ = {f(result.converted.particles)}</p>
         </>}

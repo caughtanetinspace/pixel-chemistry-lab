@@ -36,7 +36,16 @@ export function Reaction({ mode, input, setInput, replay, log, save, select, cal
 }) {
   const productMode = mode === 'products'
   const [solved, setSolved] = useState<{ query: string; source: string; result: Balanced; reaction?: KnownReaction } | undefined>(() => {
-    if (replay.stoich !== 'true' || productMode) return undefined
+    if (productMode) {
+      try {
+        const match = input && replay.reaction
+          ? findReactions(input.split('+').map(parseTerm)).find(record => record.id === replay.reaction) : undefined
+        if (!match) return undefined
+        const source = match.reactants.join(' + ') + ' → ' + match.products.join(' + ')
+        return { query: input, source, result: balanceEquation(source), reaction: match }
+      } catch { return undefined }
+    }
+    if (replay.stoich !== 'true') return undefined
     try { return { query: input, source: input, result: balanceEquation(input) } } catch { return undefined }
   })
   const [error, setError] = useState('')
